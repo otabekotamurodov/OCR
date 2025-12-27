@@ -1,0 +1,26 @@
+ocr_lib/
+yolo_lib
+data/
+models/
+
+# virtual env
+venv/
+env/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+*.log
+
+# models / weights
+*.pt
+*.onnx
+*.pdparams
+
+# system
+.DS_Store
+
+.idea/
